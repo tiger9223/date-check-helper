@@ -4,7 +4,7 @@
 
 - **개인정보처리방침**: https://tiger9223.github.io/date-check-helper/privacy.html
 - **PRO ($5, Gumroad)**: https://clscjr.gumroad.com/l/date-check-helper-pro
-- **지원 브라우저**: Microsoft Edge Add-ons · Firefox Add-ons (AMO) — 현재 심사 중(v1.2.2)
+- **지원 브라우저**: Microsoft Edge Add-ons(정식 게시, v1.2.1 — https://microsoftedge.microsoft.com/addons/detail/dnnmmbpnlmnlpdphioglifhgoejhmaab ) · Firefox Add-ons (AMO) — 심사 중(v1.2.2)
 - **무료 체험 zip(v1.2.2)**: https://github.com/tiger9223/date-check-helper/releases/tag/v1.2.2 (Edge 수동 설치 · Firefox는 임시 설치만 가능)
 
 ## 주요 기능
