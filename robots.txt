@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiger9223.github.io/date-check-helper/sitemap.xml
