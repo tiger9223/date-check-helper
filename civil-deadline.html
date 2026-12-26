@@ -107,6 +107,14 @@
   .shot img { width: 300px; max-width: 100%; height:auto; border:1px solid var(--line); border-radius: 10px; flex: 0 0 auto; }
   .shot .txt { flex: 1 1 260px; min-width: 220px; }
   .shot figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .pc-link-wrap { display:none; margin: 8px 0 4px; }
+  .pc-toast { margin: 8px 0 0; padding: 8px 11px; border-radius: 8px; background: var(--okbg); color: var(--ok); font-weight: 700; }
+  .pro-line { margin: 12px 0 0; padding: 10px 12px; border:1.5px solid var(--accent); border-radius:10px; background: var(--card); font-size: 14.5px; font-weight: 700; line-height:1.55; }
+  .pro-line a { font-weight: 700; }
+  @media (max-width: 720px) {
+    .install-desktop { display: none !important; }
+    .pc-link-wrap { display: block; }
+  }
   @media (max-width: 640px) {
     nav.top a { margin-left: 9px; font-size: 13px; }
     .shot img { width: 100%; max-width: 320px; margin: 0 auto; }
@@ -200,7 +208,12 @@
     <p class="lead">"통지받은 날부터 7일 이내"처럼 기한을 셀 때 첫날을 세는지, 만료일이 주말·공휴일이면 어디까지 넘어가는지 헷갈립니다. 날짜·기한 검산 도우미는 <b>초일 불산입</b>으로 기한 만료일을 계산하고, 만료일이 토요일·법정 공휴일이면 <b>다음 영업일</b>로 넘겨 주는 브라우저 확장입니다. 아래 <a href="#tool">바로 쓰는 웹 무료 만료일 계산기</a>는 설치 없이 지금 바로 쓸 수 있습니다. 날짜는 브라우저 안에서만 계산합니다.</p>
     <div class="cta">
       <a class="btn" href="#tool">무료 웹 계산기로 바로 계산</a>
-      <a class="btn sec" href="https://microsoftedge.microsoft.com/addons/detail/dnnmmbpnlmnlpdphioglifhgoejhmaab">Microsoft Edge에서 무료 설치</a>
+      <a class="btn sec install-desktop" href="https://microsoftedge.microsoft.com/addons/detail/dnnmmbpnlmnlpdphioglifhgoejhmaab">Microsoft Edge에서 무료 설치</a>
+    </div>
+    <div class="pc-link-wrap">
+      <button type="button" class="btn sec js-copy-url" id="pcLinkCopy">PC 브라우저에서 확장으로 쓰기 (주소 복사)</button>
+      <p class="note pc-toast" id="pcLinkToast" role="status" aria-live="polite" hidden></p>
+      <p class="note" style="margin:6px 0 0">모바일 브라우저에서는 확장 프로그램을 설치할 수 없습니다. 주소를 복사해 PC 브라우저에서 열면 Edge에서 무료로 설치할 수 있습니다.</p>
     </div>
     <p class="note">Chrome 웹 스토어 심사 중(2026-12-25 제출) — 승인되면 Chrome에서도 설치할 수 있습니다. · Firefox 140+는 임시 설치(zip)만 가능 · D-day·개월 더하기 무료 무제한 · PRO $5(1회 구매·평생)는 <a href="#price">가격 안내</a> 참고</p>
   </div>
@@ -229,7 +242,8 @@
         </div>
       </div>
       <div class="result" id="dlResult" aria-live="polite"></div>
-      <p class="note" style="margin:10px 0 0">여러 날짜 일괄 계산(TSV·마크다운 복사)·영업일 수 계산·회사 휴무일 저장은 확장 <b>PRO($5)</b>에서 제공합니다. 이 웹 계산기는 법정 기한 만료일 1건만 계산합니다.</p>
+      <p class="pro-line" id="proLine"><span class="tag pro">PRO $5</span> 여러 날짜 일괄 검산(TSV·마크다운 표 복사) · 영업일 수 계산 · 회사 휴무일 저장 — <a href="https://clscjr.gumroad.com/l/date-check-helper-pro">Gumroad에서 보기</a></p>
+      <p class="note" style="margin:10px 0 0">이 웹 계산기는 법정 기한 만료일 1건만 계산합니다. 확장의 무료 기능(D-day·개월/일 더하기·공휴일 조회)은 무제한입니다.</p>
     </div>
   </section>
 
@@ -348,7 +362,7 @@
     </table>
     <p class="note">계산하기를 누를 때마다 체험 1회가 차감됩니다. 체험이 끝나도 무료 기능은 계속 쓸 수 있습니다. 결제는 Gumroad에서 카드로 한 번, 라이선스 키를 팝업에 넣으면 됩니다. 환불·분쟁된 키는 자동 비활성화됩니다.</p>
     <div class="links">
-      <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/dnnmmbpnlmnlpdphioglifhgoejhmaab">Microsoft Edge에서 무료 설치</a>
+      <a class="btn install-desktop" href="https://microsoftedge.microsoft.com/addons/detail/dnnmmbpnlmnlpdphioglifhgoejhmaab">Microsoft Edge에서 무료 설치</a>
       <a class="btn sec" href="https://clscjr.gumroad.com/l/date-check-helper-pro">Gumroad에서 PRO ($5) 구매</a>
     </div>
     <p class="note" style="margin-top:12px">보조 설치 경로 — <a href="https://github.com/tiger9223/date-check-helper/releases/download/v1.2.3/date-check-helper-edge-v1.2.3.zip">무료 체험 zip (v1.2.3)</a>는 압축을 풀어 브라우저 확장 페이지에서 <b>개발자 모드</b>를 켜고 ‘압축 해제된 확장 프로그램 로드’로 설치합니다(일반 사용자에게는 Edge 스토어 설치를 권장). <a href="https://github.com/tiger9223/date-check-helper/releases">GitHub 릴리스(모든 zip)</a></p>
@@ -565,6 +579,55 @@
   elUnit.addEventListener('change', compute);
   document.getElementById('dlRun').addEventListener('click', compute);
   compute();
+
+  /* 모바일: PC 브라우저에서 확장을 설치할 수 있도록 현재 페이지 주소를 복사 */
+  (function () {
+    var btns = document.querySelectorAll('.js-copy-url');
+    if (!btns.length) return;
+    function legacyCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+    function findToast(btn) {
+      var el = btn.nextElementSibling;
+      while (el && !/\bpc-toast\b/.test(el.className || '')) el = el.nextElementSibling;
+      return el;
+    }
+    Array.prototype.forEach.call(btns, function (btn) {
+      var toast = findToast(btn);
+      var label = btn.textContent;
+      var timer = null;
+      function done(ok) {
+        if (ok) {
+          btn.textContent = '복사됨 ✓';
+          if (toast) { toast.textContent = '주소를 복사했어요. PC 브라우저 주소창에 붙여넣어 열면 확장을 설치할 수 있습니다.'; toast.hidden = false; }
+        } else if (toast) {
+          toast.textContent = '주소를 자동으로 복사하지 못했어요. 주소창의 주소를 직접 복사해 주세요.';
+          toast.hidden = false;
+        }
+        clearTimeout(timer);
+        timer = setTimeout(function () { btn.textContent = label; if (toast) toast.hidden = true; }, 3500);
+      }
+      btn.addEventListener('click', function () {
+        var url = location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () { done(true); }, function () { done(legacyCopy(url)); });
+        } else {
+          done(legacyCopy(url));
+        }
+      });
+    });
+  })();
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8b832549f28b4271a3bba252e598d1bb"}'></script><!-- End Cloudflare Web Analytics -->
