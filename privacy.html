@@ -29,15 +29,15 @@
 </head>
 <body>
 <main>
-  <div class="badge"><div class="logo">날</div><div><h1>개인정보처리방침 — 날짜·기한 검산 도우미</h1><div style="color:var(--muted);font-size:13px;">Date Check Helper · 버전 1.2.2</div></div></div>
-  <p class="upd">시행일: 2026-12-24 · 최종 업데이트: 2026-12-24</p>
+  <div class="badge"><div class="logo">날</div><div><h1>개인정보처리방침 — 날짜·기한 검산 도우미</h1><div style="color:var(--muted);font-size:13px;">Date Check Helper · 버전 1.2.3</div></div></div>
+  <p class="upd">시행일: 2026-12-24 · 최종 업데이트: 2026-12-26</p>
 
   <div class="card summary">
     <h2>요약 (한눈에)</h2>
     <ul>
       <li><b>날짜·페이지 텍스트는 어떤 서버로도 전송하지 않으며, PRO 라이선스 확인 시에만 입력한 라이선스 키를 <code>api.gumroad.com</code>으로 전송합니다(활성화 시 1회 + 24시간 주기 재확인, 구매자 이메일 미저장).</b></li>
       <li>모든 날짜 계산(D-day·영업일·개월/일 가감·기한 만료일)은 사용자의 브라우저 안에서만 처리됩니다. 평소에는 웹페이지에 접근하지 않고, 사용자가 "페이지에서 선택한 날짜 가져오기" 버튼을 누를 때에만 현재 탭의 선택 텍스트를 읽습니다.</li>
-      <li>회원가입·로그인·광고·분석 도구·추적 쿠키가 없으며, 개발자는 사용자의 브라우징 데이터를 수집하지 않습니다.</li>
+      <li>회원가입·로그인·광고·추적 쿠키가 없고, <b>확장프로그램 자체에는 분석 도구가 없습니다</b>. 확장 안내 <b>웹사이트</b>의 쿠키리스 방문 통계는 확장과 무관하며 아래 5항에 따로 안내합니다.</li>
     </ul>
   </div>
 
@@ -89,8 +89,22 @@
   </div>
 
   <div class="card">
-    <h2>5. 시행일 · 문의</h2>
-    <p>시행일: <b>2026-12-24</b></p>
+    <h2>5. 확장 안내 웹사이트의 방문 통계 (확장프로그램과 무관)</h2>
+    <p>이 항목은 <b>확장프로그램이 아니라</b> 확장을 소개하는 웹사이트(<code>https://tiger9223.github.io/date-check-helper/</code>)에만 해당합니다. <b>확장프로그램 자체는 쿠키·분석 도구·추적 장치를 전혀 사용하지 않으며 어떤 방문 정보도 수집하지 않습니다.</b></p>
+    <ul>
+      <li>확장 안내 웹사이트는 방문 수를 파악하기 위해 무료·쿠키리스 도구인 <b>Cloudflare Web Analytics</b>를 사용합니다.</li>
+      <li>이 도구는 쿠키, <code>localStorage</code>, <code>sessionStorage</code>, <code>IndexedDB</code> 등 브라우저 저장소를 사용하지 않으며, IP 주소·User-Agent 등으로 개인을 식별(핑거프린팅)하지 않습니다.</li>
+      <li>브라우저 성능 API에서 읽은 페이지 조회, 유입 경로(참조 URL), 브라우저·운영체제·기기 종류, 국가, 페이지 로딩 성능(Core Web Vitals) 같은 집계용 정보만 Cloudflare, Inc.로 전송됩니다. 전송 시 받은 IP 주소는 Cloudflare가 가까운 데이터센터에서 폐기하고 저장하지 않습니다.</li>
+      <li>이 통계에는 확장프로그램에 입력한 날짜·선택한 페이지 텍스트·라이선스 키가 포함되지 않습니다.</li>
+      <li>통계는 집계 수치로만 보관되며, 운영자는 개별 방문자를 추적하지 않습니다.</li>
+      <li>원하지 않으면 브라우저의 추적 차단 기능이나 광고·스크립트 차단기로 통계 스크립트를 막을 수 있으며, 사이트 이용에는 영향이 없습니다.</li>
+      <li>처리 주체: Cloudflare, Inc. — <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer" target="_blank">Cloudflare 개인정보처리방침</a></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>6. 시행일 · 문의</h2>
+    <p>시행일: <b>2026-12-24</b> · 최종 업데이트: <b>2026-12-26</b></p>
     <p>개인정보 관련 문의: <b>clscjr8496@gmail.com</b></p>
   </div>
 
@@ -98,8 +112,9 @@
   <div class="card">
     <h2>Privacy Policy (English summary)</h2>
     <p class="en">Date Check Helper <b>never sends dates, calculated results or page content to any server</b>. All calculations (D-day, business days, month/day addition, deadline) happen locally in your browser. The extension does not access web pages by default; it reads the selected text in the current tab only when you click "Grab selected date" (<code>activeTab</code> + <code>scripting</code>), and never on browser-internal pages such as <code>chrome://</code>, <code>edge://</code> or <code>about:</code>.</p>
-    <p class="en">The only outbound request is the Gumroad license verification call (<code>POST https://api.gumroad.com/v2/licenses/verify</code>) sent only when you enter a PRO license key, containing only your license key and the product ID, to verify the purchase and detect refunded / charged-back / disputed purchases. While a license is active, this validity check (refund/chargeback/dispute status only) is repeated in the background <b>every 24 hours</b>, again sending only the license key and product ID. No dates or personal information are ever sent, and purchase email addresses returned by Gumroad are discarded, not stored. Locally, your browser stores your license key and status, free-trial usage (max 3) and your custom holiday edits via <code>chrome.storage.local</code>. No analytics, ads, accounts, or cookies are used.</p>
-    <p class="en">Effective date: <b>2026-12-24</b> · Contact: <b>clscjr8496@gmail.com</b></p>
+    <p class="en">The only outbound request is the Gumroad license verification call (<code>POST https://api.gumroad.com/v2/licenses/verify</code>) sent only when you enter a PRO license key, containing only your license key and the product ID, to verify the purchase and detect refunded / charged-back / disputed purchases. While a license is active, this validity check (refund/chargeback/dispute status only) is repeated in the background <b>every 24 hours</b>, again sending only the license key and product ID. No dates or personal information are ever sent, and purchase email addresses returned by Gumroad are discarded, not stored. Locally, your browser stores your license key and status, free-trial usage (max 3) and your custom holiday edits via <code>chrome.storage.local</code>. The extension itself uses no analytics, ads, accounts, or cookies.</p>
+    <p class="en">Separately from the extension, the extension's informational website (https://tiger9223.github.io/date-check-helper/) uses Cloudflare Web Analytics, a free cookieless analytics service, to count page visits (page views, referrer, browser/OS/device, country and loading performance). It sets no cookies or browser storage, does not fingerprint visitors, and never receives dates, page text or license keys. You can block the analytics script with a content blocker; the site still works. See Cloudflare's privacy policy (https://www.cloudflare.com/privacypolicy/) for details. The extension itself uses no analytics.</p>
+    <p class="en">Effective date: <b>2026-12-24</b> · Last updated: <b>2026-12-26</b> · Contact: <b>clscjr8496@gmail.com</b></p>
   </div>
 </main>
 </body>
